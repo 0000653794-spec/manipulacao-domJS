@@ -126,4 +126,18 @@ painel.innerHTML =  "<strong>URGENTE:</strong> Manutenção hoje às 22h.";
 
 // Escreva o código do Bloco 4 abaixo:
 
+/*Atividade 4.1: Auditoria de Imagem*/
 
+const imagem = document.querySelector("#avatar-usuario");
+console.log(imagem.getAttribute('src'));
+
+/*Atividade 4.2: Troca de Avatar e Acessibilidade*/
+
+imagem.setAttribute('src', 'img/nova-url');
+imagem.setAttribute('alt', 'Beatriz Ester da Silva');
+
+/*Atividade 4.3: Portifólio em Nova Aba*/
+
+const botao = document.querySelector("#link-portfolio");
+botao.setAttribute('href','https://github.com');
+botao.setAttribute ('target="_blank');
