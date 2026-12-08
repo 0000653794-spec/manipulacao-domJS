@@ -30,7 +30,7 @@ console.log(titulo);
 const usuarioN = document.querySelector("#usuario-nome");
 const usuarioC = document.querySelector("#usuario-cargo");
 const usuarioS = document.querySelector("#usuario-status");
-\
+
 console.log(usuarioN);
 console.log(usuarioC);
 console.log(usuarioS);
@@ -133,7 +133,7 @@ console.log(imagem.getAttribute('src'));
 
 /*Atividade 4.2: Troca de Avatar e Acessibilidade*/
 
-imagem.setAttribute('src', 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80"');
+imagem.setAttribute('src', 'https://mediatalks.uol.com.br/wp-content/uploads/2023/12/Sapo-flores-Wikicommons-fotografia-de-natureza-e1673630178143.jpg');
 imagem.setAttribute('alt', 'Beatriz Ester da Silva');
 
 /*Atividade 4.3: Portifólio em Nova Aba*/
