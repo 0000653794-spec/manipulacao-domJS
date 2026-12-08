@@ -133,7 +133,7 @@ console.log(imagem.getAttribute('src'));
 
 /*Atividade 4.2: Troca de Avatar e Acessibilidade*/
 
-imagem.setAttribute('src', 'img/nova-url');
+imagem.setAttribute('src', 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80"');
 imagem.setAttribute('alt', 'Beatriz Ester da Silva');
 
 /*Atividade 4.3: Portifólio em Nova Aba*/
